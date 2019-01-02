@@ -35,13 +35,6 @@
         userId: 2,
         category: ["driving", "clumsy"]
       }
-    },
-    scoreCard: {
-      1: {
-        id: 1,
-        title: "You need to improve your driving",
-        url: "www.improve-your-driving.com"
-      }
     }
   },
   errors: {
